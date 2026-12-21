@@ -22,6 +22,15 @@ namespace util {
     }
 
 
+    int sub(int a, int b) {
+        return a - b;
+    }
+
+    double sub(double a, double b) {
+        return a - b;
+    }
+
+
 
     int random(int min, int max) {
 
