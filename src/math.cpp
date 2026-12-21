@@ -17,6 +17,10 @@ namespace util {
         return a + b;
     }
 
+    double add(double a, double b) {
+        return a + b;
+    }
+
 
 
     int random(int min, int max) {

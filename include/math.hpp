@@ -7,6 +7,7 @@
 namespace util {
     
     int add(int a, int b);
+    double add(double a, double b);
     int mult(int a, int b);
     double mult(double a, double b);
     
