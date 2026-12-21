@@ -26,7 +26,13 @@ int main(int argc, char* argv[]) {
     auto* bogosort = app.add_subcommand("bogosort", "perform a bogosort");
     std::vector<int> bogoNumbers;
     bogosort->add_option("numbers", bogoNumbers, "numbers to be bogoed")->required();
-    
+
+
+    auto* substract = app.add_subcommand("sub", "subtract 2 numbers");
+    double number1, number2;
+    substract->add_option("--n1", number1, "number that will get the subtraction")->required();
+    substract->add_option("--n2", number2, "number that will be subtracted from n1")->required();
+
     app.require_subcommand(1);
 
     CLI11_PARSE(app, argc, argv);
@@ -40,6 +46,11 @@ int main(int argc, char* argv[]) {
     if(*bogosort) {
         util::bogosort(bogoNumbers);
         std::cout << util::stringify(bogoNumbers) << '\n';
+    }
+
+    if(*substract) {
+        double result = util::sub(number1, number2);
+        std::cout << result << '\n';
     }
     return 0;
 }
