@@ -33,6 +33,12 @@ namespace util {
     }
 
 
+    /*
+        sub(a, b)
+
+        resta al minuendo `a` el substraendo `b`
+        retorna el resultado 
+    */
     int sub(int a, int b) {
         return a - b;
     }
