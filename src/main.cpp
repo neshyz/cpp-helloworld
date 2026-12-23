@@ -21,8 +21,6 @@ int main(int argc, char* argv[]) {
     random->add_option("--max", randomMax)->capture_default_str();
     random->add_option("--count", randomCount)->capture_default_str();
     
-
-
     auto* bogosort = app.add_subcommand("bogosort", "perform a bogosort");
     std::vector<int> bogoNumbers;
     bogosort->add_option("numbers", bogoNumbers, "numbers to be bogoed")->required();
