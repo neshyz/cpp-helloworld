@@ -4,12 +4,6 @@
 
 namespace util {
 
-    /*
-        mult(a, b)
-        multiplica 2 valores y retorna el resultado como double o integer,
-        dependiendo el valor de los parametros
-        a, b pueden ser double o integer 
-    */
     double mult(double a, double b) {
         return a * b;
     }
@@ -18,12 +12,6 @@ namespace util {
         return a * b;
     }
 
-
-    /*
-        add(a, b)
-        suma a y b
-        retorna el resultado
-    */
     int add(int a, int b) {
         return a + b;
     }
@@ -33,12 +21,6 @@ namespace util {
     }
 
 
-    /*
-        sub(a, b)
-
-        resta al minuendo `a` el substraendo `b`
-        retorna el resultado 
-    */
     int sub(int a, int b) {
         return a - b;
     }
@@ -47,13 +29,6 @@ namespace util {
         return a - b;
     }
 
-
-
-    /*
-        random(min, max)
-        genera un numero aleatorio
-        min y max pueden ser int o double
-    */
     int random(int min, int max) {
 
         if(!(min <= max)) {
@@ -88,25 +63,12 @@ namespace util {
     }
 
 
-
-
-
-
-    /*
-        bogosort(vector vec)
-
-        recibe un vector y lo ordena usando el eficiente algoritmo bogosort
-    */
     void bogosort(std::vector<int>& vec) {
         while(!isSorted(vec)) {
             shuffle(vec);
         }
     }
 
-    /*
-        isSorted(vector vec)
-        retorna true si el vector esta ordenado
-    */
     bool isSorted(std::vector<int> vec) {
         for(std::size_t idx = 0; idx + 1 < vec.size(); idx++) {
             if(vec.at(idx) > vec.at(idx + 1)) {
@@ -116,12 +78,7 @@ namespace util {
 
         return true;
     }
-    
 
-    /*
-        shuffle(vector vec)
-        desordena un vector
-    */
     void shuffle(std::vector<int>& vec) {
         for(std::size_t idx = 0; idx < vec.size(); idx++) {
             std::swap(vec[idx], vec[random(0, static_cast<int>(vec.size()) - 1)]);
